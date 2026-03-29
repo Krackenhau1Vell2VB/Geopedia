@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "fb38",
+      "username": "Tod",
+      "password": "password"
+    },
+    {
+      "id": "775e",
+      "username": "Tod ",
+      "password": "password"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
